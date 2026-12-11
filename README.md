@@ -1,6 +1,30 @@
-Hi there
-My name is Zhenyu Hu, or you can call my perfer name Kevin. I'm currently Senior student on college and have interested in all things Html, java, and Computer Science!
+# Zhenyu Hu
 
-I recently helped my mom built her massage store website, click [here](https://huisboss.github.io/Massage/Massage.html)
+I study computer science at Kennesaw State University. At MARTA, I used
+Flexera One to investigate software asset and license records. At KSU’s
+Dean’s Office, I help students and faculty troubleshoot technical issues.
 
-I'm looking for all job opportunities, including co-op, internship, and part-time jobs! contact me at (zkevinhuntz@gmail.com)
+My projects focus on user interfaces, web applications, and tools that
+support everyday workflows.
+
+## Selected projects
+
+### [AI Chess Game](https://huisboss.github.io/Chess-game-AI/)
+I designed and implemented the main menu and in-game controls for our
+four-person capstone team using Unreal Engine 5 and UMG. My work included
+AI difficulty selection, resign and redo controls, and visual feedback.
+
+### Restaurant Employee System Simulator
+I implemented Java application logic and role-based access controls for
+a team project simulating restaurant employee workflows.
+
+### Responsive Service Business Website
+I built and deployed a mobile-responsive website using HTML, CSS, and
+JavaScript. It includes service information, pricing, and an appointment
+scheduling interface.
+
+## Technical skills
+
+Java · Python · JavaScript · SQL · HTML/CSS · Git · Unreal Engine 5 UMG
+
+Based in the Atlanta area and open to opportunities in Los Angeles.
