@@ -9,6 +9,9 @@ support everyday workflows.
 
 ## Selected projects
 
+### [Student Performance Classification](./Student-Performance-Classification/)
+I trained a decision tree in Scala with Apache Spark MLlib and inspected its splits, confusion matrix, and feature importance across 50 course examples.
+
 ### [AI Chess Game](https://huisboss.github.io/Chess-game-AI/)
 I designed and implemented the main menu and in-game controls for our
 four-person capstone team using Unreal Engine 5 and UMG. My work included
